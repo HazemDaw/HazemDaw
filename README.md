@@ -67,7 +67,9 @@ My experience spans cross-platform mobile development, backend systems, and appl
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HazemDaw&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=HazemDaw&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true"
+    alt="Contribution Graph" />
 </p>
 
 ### 💭 Dev Quote
